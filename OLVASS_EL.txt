@@ -1,0 +1,40 @@
+ARRAKIS – SZABADULÁS · képek cseréje
+=====================================
+
+A kepek_eredeti mappában van a játék összes képe szerkeszthető SVG-ként.
+Megnyithatod őket Inkscape-ben (ingyenes), Figmában, Illustratorban vagy Affinityben.
+
+HOGYAN CSERÉLD LE EGY KÉPET
+1. Szerkeszd a képet, vagy készíts helyette egy újat (rajz, fotó, AI-kép, bármi).
+2. Mentsd el a "kepek" mappába PONTOSAN UGYANAZZAL A NÉVVEL.
+   Formátum lehet: .svg, .png, .jpg vagy .webp
+   (pl. kepek/desert.jpg vagy kepek/caladan.png)
+3. Töltsd fel a GitHubra az index.html mellé a teljes "kepek" mappát.
+   Kész: a játék automatikusan a te képedet mutatja.
+   Ha egy kép nincs a kepek mappában, a beépített marad. A kepek mappa lehet üres is.
+
+JELENETEK (a próbák tetején) – arány kb. 20:7, pl. 1600 × 560 px
+  caladan.svg   1. A Gom Jabbar próbája (caladani terem, fekete doboz)
+  kynes.svg     2. A fűszer titkos kódja (Kynes raktára)
+  desert.svg    3. Menekülés Shai-Hulud elől (sivatag) – a kezdőképernyőn is ez van
+  water.svg     4. A víz az élet (barlangi víztároló)
+  wall.svg      5. A fremen fal titkos írása (kőfal)
+  cockpit.svg   6. Az ornitopter vészhelyzeti rendszere (pilótafülke)
+  vision.svg    7. Paul látomása
+  chamber.svg   8. Az Élet Vize (kamra a kőkoronggal)
+  dawn.svg      Győzelmi képernyő (napfelkelte)
+  fejlec.svg    A legfelső fejléc – arány kb. 10:3, pl. 2400 × 720 px
+
+  Tipp: a kép széleit telefonon levághatja a játék, ezért a lényeg legyen középen.
+  Az alsó kb. 20%-ra rácsúszik a próba címe, oda ne kerüljön fontos részlet.
+  Ha a fejlécet lecseréled, a rajta átrepülő ornitopter animációja eltűnik.
+
+IKONOK és PORTRÉK (kepek_eredeti/ikonok, kepek_eredeti/portrek – 9 szereplő)
+  Ezek a kellékek, jutalmak és szereplők rajzai. Ezeket nem lehet a kepek mappával
+  lecserélni, mert a kódba vannak építve. Ha ezeken változtatnál, küldd vissza a
+  szerkesztett fájlt, és beépítem.
+
+ALÁFESTŐ ZENE
+  A zene (Hans Zimmer: Gom Jabbar) már benne van az index.html-ben, külön fájl nem kell.
+  A "Hang: be" gombbal halkan beúszik és végtelenítve szól.
+  Ha másik zenét szeretnél, szólj, és kicserélem.
